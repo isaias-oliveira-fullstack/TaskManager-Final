@@ -1,0 +1,84 @@
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Maven
+# =========================
+target/
+
+# =========================
+# Diretórios de build
+# =========================
+bin/
+build/
+out/
+
+# =========================
+# Arquivos temporários
+# =========================
+*.tmp
+*.temp
+*.cache
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDEs
+# =========================
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# =========================
+# Banco de dados local
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Sistema Operacional
+# =========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Vim
+*.swp
+*.swo
+
+# =========================
+# JavaFX
+# =========================
+hs_err_pid*
+replay_pid*
